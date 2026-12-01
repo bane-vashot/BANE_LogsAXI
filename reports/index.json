@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261130-200804-u89q",
+      "title": "Vashot",
+      "commanders": [
+        "Vashot"
+      ],
+      "guild": {
+        "id": "3C8FE779-F752-4856-AEBE-6AABE18A6C97",
+        "name": "Nightmares Bane",
+        "tag": "BANE"
+      },
+      "dateStart": "2026-12-01T02:08:04.000Z",
+      "dateEnd": "2026-12-01T03:24:27.699Z",
+      "dateLabel": "11/30/2026, 8:08:04 PM - 11/30/2026, 9:24:27 PM",
+      "url": "https://bane-vashot.github.io/BANE_LogsAXI/?report=20261130-200804-u89q",
+      "publishedBy": "bane-vashot",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 10,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 8,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 32
+      }
+    },
+    {
       "id": "20261129-193112-5ht7",
       "title": "Geira Niell",
       "commanders": [

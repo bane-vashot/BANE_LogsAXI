@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261201-203634-aoly",
+      "title": "Vashot",
+      "commanders": [
+        "Vashot"
+      ],
+      "guild": {
+        "id": "3C8FE779-F752-4856-AEBE-6AABE18A6C97",
+        "name": "Nightmares Bane",
+        "tag": "BANE"
+      },
+      "dateStart": "2026-12-02T02:36:34.000Z",
+      "dateEnd": "2026-12-02T03:48:35.014Z",
+      "dateLabel": "12/1/2026, 8:36:34 PM - 12/1/2026, 9:48:35 PM",
+      "url": "https://bane-vashot.github.io/BANE_LogsAXI/?report=20261201-203634-aoly",
+      "publishedBy": "bane-vashot",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 16,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 41,
+        "avgEnemySize": 53
+      }
+    },
+    {
       "id": "20261130-200804-u89q",
       "title": "Vashot",
       "commanders": [

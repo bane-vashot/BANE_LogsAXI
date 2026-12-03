@@ -9,6 +9,42 @@
   },
   "entries": [
     {
+      "id": "20261202-195529-fkx4",
+      "title": "Papa Akram, Pycachu, R A D E E",
+      "commanders": [
+        "Papa Akram",
+        "Pycachu",
+        "R A D E E"
+      ],
+      "guild": {
+        "id": "95708762-3C54-F011-81AC-95DFE50946EB",
+        "name": "Hazardous Guild",
+        "tag": "HZRD"
+      },
+      "dateStart": "2026-12-03T01:55:29.000Z",
+      "dateEnd": "2026-12-03T02:59:41.322Z",
+      "dateLabel": "12/2/2026, 7:55:29 PM - 12/2/2026, 8:59:41 PM",
+      "url": "https://bane-vashot.github.io/BANE_LogsAXI/?report=20261202-195529-fkx4",
+      "publishedBy": "bane-vashot",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 13,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 5,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 38,
+        "avgEnemySize": 49
+      }
+    },
+    {
       "id": "20261201-203634-aoly",
       "title": "Vashot",
       "commanders": [

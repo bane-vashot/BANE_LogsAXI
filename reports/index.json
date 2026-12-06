@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.3"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261205-200948-45cq",
+      "title": "Vashot",
+      "commanders": [
+        "Vashot"
+      ],
+      "guild": {
+        "id": "3C8FE779-F752-4856-AEBE-6AABE18A6C97",
+        "name": "Nightmares Bane",
+        "tag": "BANE"
+      },
+      "dateStart": "2026-12-06T02:09:48.000Z",
+      "dateEnd": "2026-12-06T03:17:16.273Z",
+      "dateLabel": "12/5/2026, 8:09:48 PM - 12/5/2026, 9:17:16 PM",
+      "url": "https://bane-vashot.github.io/BANE_LogsAXI/?report=20261205-200948-45cq",
+      "publishedBy": "bane-vashot",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 15,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 32,
+        "avgEnemySize": 41
+      }
+    },
     {
       "id": "20261204-200955-ssef",
       "title": "Vashot",

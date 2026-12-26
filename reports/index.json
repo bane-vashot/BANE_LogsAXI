@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261225-201901-qb0g",
+      "title": "Vashot",
+      "commanders": [
+        "Vashot"
+      ],
+      "guild": {
+        "id": "3C8FE779-F752-4856-AEBE-6AABE18A6C97",
+        "name": "Nightmares Bane",
+        "tag": "BANE"
+      },
+      "dateStart": "2026-12-26T02:19:01.000Z",
+      "dateEnd": "2026-12-26T03:57:37.040Z",
+      "dateLabel": "12/25/2026, 8:19:01 PM - 12/25/2026, 9:57:37 PM",
+      "url": "https://bane-vashot.github.io/BANE_LogsAXI/?report=20261225-201901-qb0g",
+      "publishedBy": "bane-vashot",
+      "summary": {
+        "borderlandsPct": 0.2222222222222222,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 14,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 4,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 54
+      }
+    },
+    {
       "id": "20261222-200622-6qks",
       "title": "Vashot",
       "commanders": [
